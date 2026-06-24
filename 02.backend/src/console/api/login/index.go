@@ -5,6 +5,7 @@ import (
 	"net/http"
 	"react_go_app/src/console/api"
 	"react_go_app/src/db2/tables/m_account"
+	"react_go_app/src/db2/tables/t_account_authoricate"
 	"react_go_app/src/validate"
 )
 
@@ -26,6 +27,7 @@ type ResponseUserData struct {
 type ResponseLogin struct {
 	Status   bool             `json:"status"`
 	UserData ResponseUserData `json:"userData"`
+	ErrorNO  string           `json:"errorNo"`
 }
 
 // Ligin API
@@ -68,21 +70,30 @@ var Login = api.IAPI{
 
 		if err != nil {
 			api.Out(res, ResponseLogin{
-				Status: false,
+				Status:  false,
+				ErrorNO: "1",
 			})
 			return
 		}
 
 		if userData.Identify == "" {
 			api.Out(res, ResponseLogin{
-				Status: false,
+				Status:  false,
+				ErrorNO: "2",
 			})
 			return
 		}
 
+		// ログイン認証情報の保存
+		tokenSalt, err := t_account_authoricate.Save(t_account_authoricate.TableData{
+			AccountId: userData.Identify,
+			UUID:      body.UUID,
+		})
+
 		if err != nil {
 			api.Out(res, ResponseLogin{
-				Status: false,
+				Status:  false,
+				ErrorNO: "3",
 			})
 			return
 		}
@@ -94,7 +105,7 @@ var Login = api.IAPI{
 				Identify:  userData.Identify,
 				User:      body.Username,
 				Email:     userData.Email,
-				TokenSalt: "",
+				TokenSalt: tokenSalt,
 			},
 		})
 	},

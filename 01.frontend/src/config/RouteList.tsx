@@ -1,6 +1,7 @@
 import { Rtn } from "../lib/App";
 import { Home } from "../pages/Home";
-import { Page1 } from "../pages/Page1";
+import { Login } from "../pages/Login/Login";
+import { Logined } from "../pages/Logined/Logined";
 import { Page2Detail } from "../pages/Page2/Detail";
 import { Page2Edit } from "../pages/Page2/Edit";
 import { Page2List } from "../pages/Page2/List";
@@ -11,8 +12,20 @@ export const RouteList = {
     /** TOPページ */
     Home: Rtn("/", Home),
 
-    /** Page1 */
-    Page1: Rtn("/page1", Page1),
+    /** ログイン */
+    Login: {
+
+        /** ログイン画面 */
+        Login: Rtn("/login", Login),
+
+        /** パスワードがない場合の画面 */
+        NoExistPW: Rtn("/login/noexistspw", Login),
+    },
+
+    Logined: {
+
+        Logined: Rtn("/logined", Logined),
+    },
 
     /** Page2 */
     Page2: {

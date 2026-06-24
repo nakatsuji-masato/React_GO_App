@@ -7,6 +7,8 @@ interface AuthClient {
     accountId: string,
     uuid: string,
     tokenSalt: string,
+    user: string,
+    email: string,
 }
 
 export const Auth = {
@@ -66,6 +68,8 @@ export const Auth = {
         const authData = Auth.get();
         authData.accountId = res.userData.identify;
         authData.tokenSalt = res.userData.tokenSalt;
+        authData.user = res.userData.user;
+        authData.email = res.userData.email;
         Auth.set(authData);
 
         return res;
@@ -86,8 +90,5 @@ export const Auth = {
         const newData = {} as AuthClient;
         newData.uuid = authData.uuid;
         Auth.set(newData);
-
-        // ログイン画面に戻る
-//        Navi.next(RouteList.Login);
     },
 };

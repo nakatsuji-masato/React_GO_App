@@ -3,6 +3,7 @@ package console
 import (
 	"net/http"
 	"react_go_app/src/core/environment"
+	"react_go_app/src/db2/tables/t_account_authoricate"
 )
 
 func ConsoleAPI(res http.ResponseWriter, req *http.Request) {
@@ -20,9 +21,18 @@ func ConsoleAPI(res http.ResponseWriter, req *http.Request) {
 		}
 
 		if api_.Authorization == true {
+			// 認証APIの場合
+
+			// リクエストヘッダーからUUIDとトークンの存在を確認
+			// 無ければAPIアクセスをブロック
 			uuid := req.Header.Get("Uuid")
 			token := req.Header.Get("Authorization")
 			if token == "" || uuid == "" {
+				continue
+			}
+
+			if t_account_authoricate.TokenCheck(uuid, token) == false {
+				// トークン照合チェックをして、falseの場合はAPIアクセスをブロック
 				continue
 			}
 		}

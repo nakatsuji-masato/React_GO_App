@@ -1,4 +1,4 @@
-.login_form {
+.login {
     position: fixed;
     left: 50%;
     top: 50%;
@@ -6,7 +6,19 @@
     border: solid 1px gray;
     padding: 20px;
 }
-.login_form h2 {
+.login h2 {
     font-weight:normal;
+    margin-top:0;
     text-align:center;
+}
+.login button {
+    display:block;
+    width:100%;
+    background: green;
+    color: white;
+    border:none;
+    padding: 10px 0;
+}
+.login .item {
+    margin-bottom:10px;
 }
