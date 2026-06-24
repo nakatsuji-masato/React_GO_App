@@ -1,0 +1,16 @@
+{
+    "name": "react_go_app",
+    "version": "0.0.1",
+    "scripts": {
+        "frontbuild": "rm -rf ../02.backend/resources/console && cd 01.frontend && npm run build",
+        "backbuild_win": "cd ./02.backend && set CGO_ENABLED=1&& set GOOS=windows&& set GOARCH=amd64&& go build -o ../00.dist/win.exe",
+        "backbuild_linux": "cd ./02.backend && set CGO_ENABLED=1&& set GOOS=linux&& set GOARCH=amd64&& go build -o ../00.dist/linux",
+        "backbuild_macos": "cd ./02.backend && set CGO_ENABLED=1&& set GOOS=darwin&& set GOARCH=amd64&& go build -o ../00.dist/macos",
+        "build": "npm run frontbuild && npm run backbuild_win",
+        "view": "npm run build && cd ./00.dist && win",
+        "bk_view": "npm run backbuild_win && cd ./00.dist && win"
+    },
+    "devDependencies": {
+        "esbuild": "^0.27.2"
+    }
+}

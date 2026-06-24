@@ -1,0 +1,39 @@
+.shortMessage {
+  position:fixed;
+  left:50%;
+  top: 30px;
+  width:80%;
+  background: green;
+  color: white;
+  padding:10px 15px;
+  border-radius:5px;
+  transform: translateX(-50%);
+  border:solid 2px white;
+  z-index:100;
+}
+.shortMessage.alert {
+  background: red;
+  z-index:101;
+}
+.shortMessage > * {
+  display:inline-block;
+  vertical-align:top;
+}
+.shortMessage p {
+  margin:0;
+  padding:0;
+}
+.shortMessage .title {
+  font-weight:bold;
+  margin-bottom:5px;
+}
+
+.shortMessage a {
+  font-size:24px;
+  line-height:1em;
+  font-weight: bold;;
+  margin-right:10px;
+  text-decoration:none;
+  cursor:pointer;
+  color: white;
+}

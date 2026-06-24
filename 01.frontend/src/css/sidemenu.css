@@ -1,0 +1,42 @@
+.sidemenu {
+    position:fixed;
+    left:0;
+    top: 0;
+    width:300px;
+    height:100%;
+    background:#313131;
+}
+.sidemenu + .mcontent {
+    position:fixed;
+    left: 300px;
+    top:0;
+    height:100%;
+    width : calc(100% - 300px);
+    overflow:auto;
+}
+header + .sidemenu {
+    top: 50px;
+    height:calc(100% - 50px);
+}
+header + .sidemenu + .mcontent {
+    top: 50px;
+    height:calc(100% - 50px);
+}
+.mcontent .content {
+    margin: 20px;
+}
+.sidemenu .list .li {
+    margin:10px;
+}
+.sidemenu .list .li.now a{
+    font-weight:bold;
+    background: #145140;
+}
+.sidemenu .list a {
+    background:#202020;
+    padding:10px;
+    margin:5px;
+    text-decoration:none;
+    display:block;
+    color: white;    
+}

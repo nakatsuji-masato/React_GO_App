@@ -1,0 +1,46 @@
+.toplist {
+    overflow:hidden;
+    zoom: 1;
+}
+.toplist > * {
+    float:left;
+    width: 140px;
+    text-align:center;
+}
+
+.toplist > * a {
+  text-decoration:none;
+  margin:10px;
+  display:block;
+  border-radius:10px;
+  background:#353535;
+  height:120px;
+  line-height:120px;
+  font-size:15px;
+  color: white;
+}
+.toplist > * a.account {
+  background: red;
+}
+.toplist > * a.function {
+  background: darkorange;
+  color: black;
+}
+.toplist > * a.api {
+  background: red;
+}
+.toplist > * a.storage {
+  background: darkcyan;
+}
+.toplist > * a.webs {
+  background: darkgreen;
+}
+.toplist > * a.domain {
+  background: rgb(148, 9, 148);
+}
+.toplist > * a.logMonitoring {
+  background: darkblue;
+}
+.toplist > * a.blocker {
+  background: rgb(83, 0, 83);
+}

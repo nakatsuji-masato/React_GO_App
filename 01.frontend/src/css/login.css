@@ -1,0 +1,12 @@
+.login_form {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border: solid 1px gray;
+    padding: 20px;
+}
+.login_form h2 {
+    font-weight:normal;
+    text-align:center;
+}

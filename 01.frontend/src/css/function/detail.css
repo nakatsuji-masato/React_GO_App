@@ -1,0 +1,26 @@
+.testarea {
+    background: #105114;
+    border:solid 2px green;
+    padding:10px;
+    margin-top:20px;
+}
+.testarea .info {
+    border:none;
+}
+.testarea .info p {
+    margin:0;
+    display:inline-block;
+    margin-right:20px;
+    font-weight:bold;
+}
+.testarea .code {
+    background: #093109;
+    padding:10px;
+}
+.testarea.error {
+    background:#a22;
+    border:solid 2px red;
+}
+.testarea.error .code {
+    background:#511;
+}
