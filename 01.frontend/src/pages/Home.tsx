@@ -2,6 +2,10 @@ import { Layout } from "./Layout"
 import { RouteList } from "../config/RouteList";
 import { ALink } from "../lib/ALink";
 
+/**
+ * TOP画面
+ * @returns 
+ */
 export const Home = () => {
 
     return (

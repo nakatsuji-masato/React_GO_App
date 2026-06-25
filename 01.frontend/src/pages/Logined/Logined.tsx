@@ -7,10 +7,7 @@ import { ShortMessage } from "../../lib/ShortMessage";
 export const Logined = () => {
     
     // ログイン認証済チェック
-    if (!Auth.loginCheck()) {
-        // 未ログインの場合
-        return <p>ログインされていないため、この画面は表示できません。</p>;
-    }
+    if (!Auth.loginCheck()) return <p>ログインされていないため、この画面は表示できません。</p>;
 
     const onClick = async () => {
 

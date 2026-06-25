@@ -1,7 +1,11 @@
 import { JSX, useState } from "react";
 import { StaticData } from "./StaticData";
+// @ts-ignore: Cannot find module or type declaration for side-effect import.
 import "./ShortMessage.css";
 
+/**
+ * Short Message Dialog Interface
+ */
 export interface IShortMessage {
 
     /** ShortMessage Title */
@@ -24,6 +28,9 @@ export interface IShortMessageT extends IShortMessage {
     context: ShortMessage,
 }
 
+/**
+ * Short Message Dialog
+ */
 export class ShortMessage {
 
     public static _NAME : string = "def__shortmessage";
@@ -92,7 +99,6 @@ export class ShortMessage {
         const { [this.id!]: _, ...shortMessages } = StaticData.get(ShortMessage._NAME);
         StaticData.set(ShortMessage._NAME, shortMessages);
     }
-
 }
 
 export const ShortMessageComponent = () => {

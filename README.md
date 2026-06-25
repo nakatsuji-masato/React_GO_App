@@ -35,3 +35,17 @@ $ npm run view
 |user|admin|
 |pass|12345|
 
+初回起動前は何もアカウント情報は入っていないので  
+``02.backend\src\db2\init\init.go``にある  
+下記コードのオミットを解除する
+
+```go
+// 初期段階の場合は初期管理アカウントをInsert
+/*
+	m_account.Insert(m_account.TableData{
+		User:     "admin",
+		Password: "12345",
+    	Email:    "test@gmail.com",
+	})
+*/
+```

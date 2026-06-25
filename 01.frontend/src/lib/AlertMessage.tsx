@@ -1,3 +1,4 @@
+import { JSX } from "react";
 import { IShortMessage, ShortMessage } from "./ShortMessage";
 
 export class AlertMessage {
@@ -16,3 +17,15 @@ export class AlertMessage {
         ShortMessage.allClose();
     }
 }
+/**
+ * Open AlertMessage Dialog
+ * @param message
+ * @param options 
+ * @returns 
+ */
+export const openAlertMessage = (message: string | JSX.Element, options?: IShortMessage) => {
+    return AlertMessage.open({
+        message,
+        ...options,
+    });
+};
