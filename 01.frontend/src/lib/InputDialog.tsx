@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Dialog } from "./Dialog";
 
 export const InputDialog = (message: string) => {

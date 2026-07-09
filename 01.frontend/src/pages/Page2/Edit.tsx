@@ -1,12 +1,10 @@
 import { useEffect, useState } from "react";
+import { AlertMessage, ShortMessage, Navi } from "../../lib";
 import { Layout } from "../Layout";
 import { API } from "../../models/API";
 import { Method, ValidateErrorData } from "../../models/Enum";
 import { ValidateError } from "../../ValidateError";
-import { Navi } from "../../lib/Navi";
-import { AlertMessage } from "../../lib/AlertMessage";
 import { RouteList } from "../../config/RouteList";
-import { ShortMessage } from "../../lib/ShortMessage";
 
 export const Page2Edit = () => {
 

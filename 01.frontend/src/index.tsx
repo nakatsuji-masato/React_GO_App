@@ -1,7 +1,6 @@
-import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './css/index.css';
-import { Basic } from './lib/Basic';
+import { Basic } from './lib';
 import "./config/App";
 import reportWebVitals from './reportWebVitals';
 

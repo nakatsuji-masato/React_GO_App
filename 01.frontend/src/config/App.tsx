@@ -1,8 +1,7 @@
-import { App, RouteType } from "../lib/App";
+import { App, RouteType } from "../lib";
 import { RouteList } from "./RouteList";
 
 App({
     routeType: RouteType.Hash,
     routings: RouteList,
 });
-

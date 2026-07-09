@@ -8,7 +8,9 @@ import (
 
 func main() {
 
-	fmt.Println("React+Go App Server")
+	fmt.Println("---- React + Go App Server ----------------")
+
+	// core.EnableDebugMode()
 
 	// HTTPサーバーを起動
 	go src.HttpCreateServer()
@@ -16,6 +18,6 @@ func main() {
 	// データベースの接続開始
 	dbinit.Init()
 
-	fmt.Println("http://localhost/#/")
+	fmt.Println("Please access the URL provided. => http://localhost/#/")
 	select {}
 }

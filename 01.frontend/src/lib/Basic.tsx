@@ -1,7 +1,6 @@
 import { BrowserRouter, HashRouter, Route, Routes } from "react-router-dom";
 import { ShortMessageComponent } from "./ShortMessage";
 import { DialogComponent } from "./Dialog";
-import { LoadingComponent } from "./Loading";
 import { AppConfig, IRoutings, RouteBase, RouteType } from "./App";
 import { JSX } from "react";
 import { NaviComponent } from "./Navi";
@@ -78,7 +77,6 @@ export const Basic = () => {
             <>
                 <ShortMessageComponent />
                 <DialogComponent />
-                <LoadingComponent />
                 <BindComponent />
                 <BackgroundComponent />
                 <RouteComponent />

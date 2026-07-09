@@ -1,6 +1,5 @@
+import { Navi, ALink } from "../lib";
 import { RouteList } from "../config/RouteList";
-import { ALink } from "../lib/ALink";
-import { Navi } from "../lib/Navi";
 import { Auth } from "../models/Auth";
 
 export const Layout = (props: { children: React.ReactNode }) => {

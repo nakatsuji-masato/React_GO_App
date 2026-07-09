@@ -1,10 +1,8 @@
+import { ALink, AlertMessage, Confirm } from "../../lib";
 import { Layout } from "../Layout";
 import { RouteList } from "../../config/RouteList";
 import { useEffect, useState } from "react";
 import { API } from "../../models/API";
-import { AlertMessage } from "../../lib/AlertMessage";
-import { ALink } from "../../lib/ALink";
-import { Confirm } from "../../lib/Confirm";
 
 export interface Page2Data {
     id: string,

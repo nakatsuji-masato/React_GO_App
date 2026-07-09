@@ -4,7 +4,7 @@ import (
 	"context"
 	"crypto/rand"
 	"database/sql"
-	"fmt"
+	"react_go_app/src/core"
 	"strconv"
 	"strings"
 
@@ -47,7 +47,7 @@ const letters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
 
 // テーブル作成
 func (t *Table) Create() {
-	fmt.Println("# CreateTable " + t.Name)
+	core.Debug("# CreateTable " + t.Name)
 
 	var allFields []string
 

@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
-import { Navi } from "../../lib/Navi";
+import { Navi, AlertMessage } from "../../lib";
 import { Layout } from "../Layout";
 import { API } from "../../models/API";
-import { AlertMessage } from "../../lib/AlertMessage";
 import { Page2Data } from "./List";
 import { Method } from "../../models/Enum";
 

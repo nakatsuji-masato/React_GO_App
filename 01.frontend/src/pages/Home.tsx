@@ -1,6 +1,6 @@
 import { Layout } from "./Layout"
 import { RouteList } from "../config/RouteList";
-import { ALink } from "../lib/ALink";
+import { ALink } from "../lib";
 
 /**
  * TOP画面

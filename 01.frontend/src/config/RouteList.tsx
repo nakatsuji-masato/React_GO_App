@@ -1,7 +1,7 @@
-import { Rtn } from "../lib/App";
+import { Rtn } from "../lib";
 import { Home } from "../pages/Home";
-import { Login } from "../pages/Login/Login";
-import { Logined } from "../pages/Logined/Logined";
+import { Login } from "../pages/Users/Login";
+import { Logined } from "../pages/Users/Logined";
 import { Page2Detail } from "../pages/Page2/Detail";
 import { Page2Edit } from "../pages/Page2/Edit";
 import { Page2List } from "../pages/Page2/List";

@@ -5,6 +5,22 @@
 React + Go言語の組み合わせでバイナリ化したWebアプリケーションを開発できるパッケージ  
 フロントエンドをReact、バックエンド(API含む)をGo言語で構成している
 
+```
+-00.dist				バイナリ/DB出力用ディレクトリ
+	L win.exe			実行バイナリ
+-01.frontend			フロントエンド用ソース(React)
+	L public
+	L src
+		L config
+		L css
+		L lib
+		L models
+		L pages
+		L index.tsx
+	L package.json
+-02.backend				バックエンド用ソース(Go言語)
+```
+
 ## インストール直後の設定
 
 まずフロント環境で必要なnpmパッケージをインストール

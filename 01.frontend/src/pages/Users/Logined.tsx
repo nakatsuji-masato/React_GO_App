@@ -1,13 +1,13 @@
+import { AlertMessage, ShortMessage } from "../../lib";
 import { Layout } from "../Layout";
 import { Auth } from "../../models/Auth";
 import { AuthenticatedAPI } from "../../models/API";
-import { AlertMessage } from "../../lib/AlertMessage";
-import { ShortMessage } from "../../lib/ShortMessage";
+import { UnAuthoricated } from "../Error/UnAuthoricated";
 
 export const Logined = () => {
     
     // ログイン認証済チェック
-    if (!Auth.loginCheck()) return <p>ログインされていないため、この画面は表示できません。</p>;
+    if (!Auth.loginCheck()) return UnAuthoricated();
 
     const onClick = async () => {
 
