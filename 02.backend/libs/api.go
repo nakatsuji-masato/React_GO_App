@@ -4,6 +4,7 @@ import (
 	"net/http"
 	"react_go_app/libs/environment"
 	"react_go_app/src/api"
+	"react_go_app/src/db/t_account_authoricate"
 )
 
 func ConsoleAPI(res http.ResponseWriter, req *http.Request) {
@@ -31,12 +32,10 @@ func ConsoleAPI(res http.ResponseWriter, req *http.Request) {
 				continue
 			}
 
-			/**
 			if t_account_authoricate.TokenCheck(uuid, token) == false {
 				// トークン照合チェックをして、falseの場合はAPIアクセスをブロック
 				continue
 			}
-			*/
 		}
 
 		res.Header().Set("Content-Type", "text/json")
