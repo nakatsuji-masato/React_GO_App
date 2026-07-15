@@ -5,6 +5,7 @@ import { Logined } from "../pages/Users/Logined";
 import { Page2Detail } from "../pages/Page2/Detail";
 import { Page2Edit } from "../pages/Page2/Edit";
 import { Page2List } from "../pages/Page2/List";
+import { UserCreate } from "../pages/Users/Create";
 
 /** 画面ルートリスト */
 export const RouteList = {
@@ -23,9 +24,10 @@ export const RouteList = {
     },
 
     Logined: {
-
         Logined: Rtn("/logined", Logined),
     },
+
+    UserCreate: Rtn("/userCreate", UserCreate),
 
     /** Page2 */
     Page2: {

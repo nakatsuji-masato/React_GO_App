@@ -3,8 +3,9 @@ import { useState } from "react";
 import { ValidateErrorData } from "../../models/Enum";
 import { ValidateError } from "../../ValidateError";
 import { Auth } from "../../models/Auth";
-import { Navi, AlertMessage } from "../../lib";
+import { Navi, AlertMessage, ALink } from "../../lib";
 import { RouteList } from "../../config/RouteList";
+import { Link } from "react-router-dom";
 
 export const Login = () => {
 
@@ -57,6 +58,8 @@ export const Login = () => {
                 <ValidateError errors={errors} target="password" />
             </div>
             <button onClick={submit}>Login</button>
+            <br />
+            <ALink to={RouteList.UserCreate}>Create User</ALink>
         </div>
     )
 };

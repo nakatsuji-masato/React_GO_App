@@ -1,5 +1,5 @@
 // (API) Login
-package login
+package users
 
 import (
 	"net/http"
@@ -7,7 +7,7 @@ import (
 	"react_go_app/libs/method"
 	"react_go_app/src/db/m_account"
 	"react_go_app/src/db/t_account_authoricate"
-	"react_go_app/src/validate"
+	"react_go_app/src/validate/users"
 )
 
 // リクエストデータ
@@ -34,7 +34,7 @@ type ResponseLogin struct {
 // Ligin API
 var Login = api.IAPI{
 
-	URL: "/login",
+	URL: "/user/login",
 
 	Method: method.POST,
 
@@ -51,7 +51,7 @@ var Login = api.IAPI{
 		}
 
 		// 検証チェック
-		vres := validate.Login.Verify(body)
+		vres := users.ValidateLogin.Verify(body)
 
 		if vres.Status == false {
 			// 検証チェックエラーがある場合

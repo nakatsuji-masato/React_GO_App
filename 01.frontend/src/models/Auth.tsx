@@ -54,7 +54,7 @@ export const Auth = {
 
         const uuid = Auth.getUUID();
 
-        const res = await API("/login", {
+        const res = await API("/user/login", {
             method: Method.POST,
             body: {
                 username,
@@ -85,8 +85,18 @@ export const Auth = {
     /**
      * ログアウト
      */
-    logout: () => {
+    logout: async () => {
         const authData = Auth.get();
+
+        const body = {
+            accountId: authData.accountId,
+        };
+
+        await API("/user/logout", {
+            method: Method.POST,
+            body,
+        });
+
         const newData = {} as AuthClient;
         newData.uuid = authData.uuid;
         Auth.set(newData);

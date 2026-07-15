@@ -4,8 +4,8 @@ import { Auth } from "../models/Auth";
 
 export const Layout = (props: { children: React.ReactNode }) => {
 
-    const logout = () => {
-        Auth.logout();
+    const logout = async () => {
+        await Auth.logout();
         Navi.next(RouteList.Home);
     };
 

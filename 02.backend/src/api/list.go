@@ -2,18 +2,13 @@ package api
 
 import (
 	"react_go_app/libs/api"
-	"react_go_app/src/api/login"
 	"react_go_app/src/api/logined"
-	"react_go_app/src/api/logout"
 	"react_go_app/src/api/page2"
+	"react_go_app/src/api/users"
 )
 
 // APIエンドポイントリスト
 var List = []api.IAPI{
-
-	// ログイン/ログアウt
-	login.Login,
-	logout.Logout,
 
 	// Page2関連API
 	page2.List,
@@ -23,4 +18,9 @@ var List = []api.IAPI{
 
 	// 認証APIテスト用
 	logined.Test,
+
+	// ユーザーログイン/ログアウト/登録
+	users.Login,
+	users.UserCreate,
+	users.Logout,
 }

@@ -151,6 +151,25 @@ func GetOnID(identify string) (ResponseData, error) {
 	return res, err
 }
 
+func ExistsOnUser(user string) (bool, error) {
+	res, err := db.Select(
+		"select count(*) as count from "+table.Name+" where user = ?",
+		[]interface{}{user}...,
+	)
+
+	if err != nil {
+		return false, err
+	}
+
+	count := res[0]["count"].(int64)
+
+	if count > 0 {
+		return true, nil
+	}
+
+	return false, nil
+}
+
 // レコード削除
 func Delete(identify string) error {
 	return table.Delete(identify)

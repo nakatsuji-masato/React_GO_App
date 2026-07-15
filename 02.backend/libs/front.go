@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"path"
 	"react_go_app/libs/environment"
-	"react_go_app/resources"
+	"react_go_app/libs/resources"
 )
 
 var mimeType = map[string]string{

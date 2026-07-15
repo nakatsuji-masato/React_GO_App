@@ -1,14 +1,14 @@
 // --------------------------------------------
-// (Validate) Login
+// (Validate) User Login
 // --------------------------------------------
 
-package validate
+package users
 
 import (
 	gv "github.com/nakatsuji-masato/go-validate"
 )
 
-var Login = gv.Validate{
+var ValidateLogin = gv.Validate{
 	Rules: gv.ValidateRulesMaps{
 		"username": {
 			{
